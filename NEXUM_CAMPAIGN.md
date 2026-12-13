@@ -21,3 +21,9 @@ At day 90 assess against the existing gates: unfamiliar medium DSA in 25–35 mi
 **Registry proof.** Run `python3 tools/resource_index.py RESOURCE_LIBRARY.md ENGINEERING_CAPABILITY_PROGRAM.md --search Java` from the repo. Omit search for the complete JSON export. Every matching URL retains all occurrences, original spelling, path, heading, line and column. Counts cover explicit HTTP links in the simple Markdown used here. Name-only mentions, nested link syntax, redirects, access and pedagogical quality require review.
 
 Use the export locally when inputs are private. A search selects entire groups. Their original URLs (including tracking parameters), source paths, labels and headings are retained. The unresolved array includes candidates requiring review from all inputs even during a search. Balanced parentheses in inline destinations are supported. URLs with missing delimiters or unsupported authorities are recorded there and excluded from the counts. This offline check assesses syntax only.
+
+### Registry verification
+
+Independent review at `22cb830a5686146b0bfff29d47cfb8f9e7f23074` found four parsing faults. Synthetic replay confirmed a broken bracketed host raised ValueError, an empty host entered the index, a balanced parenthesis disappeared from a destination and an unclosed Markdown destination entered the index.
+
+Correction and synthetic fixtures are pinned at `a5a87cd3126a8523326815348c01078ad59be030`. Run `python3 -m unittest discover -s tests -v` from that checkout. All three CLI tests passed, covering the four faults, neighboring valid links, invalid port and DNS label, exact occurrence location, and group search retaining each original query string. The documented Java search returned 20 occurrences across 14 keys and zero unresolved candidates. Reversing the input file order gave byte-identical JSON. SHA-256 was `774406357e19b6ebcd833827c9bb09c7777c32730943d908bcd48cb13fcb33d9` using the two relative paths above.
