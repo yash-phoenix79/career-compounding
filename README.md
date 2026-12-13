@@ -14,3 +14,5 @@ Career planning dashboard. Site setup in progress.
 - [CareerOS Work OS](resources/WORK_OS.md) — start with the minimum daily loop, then use the playbook for prioritization, delivery, risk escalation, communication, concise records, emotional regulation, and reviews.
 - [Inbox](inbox/README.md) — quickly capture ideas, questions, tasks, and anything to process later.
 - [Side projects](side_projects/README.md) — scoped experiments, research, and build decisions.
+
+- [NEXUM 90-day engineering campaign](NEXUM_CAMPAIGN.md) — exercises and evidence gates inside the existing practice budget.
