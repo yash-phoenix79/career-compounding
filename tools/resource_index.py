@@ -47,7 +47,7 @@ def identity(url):
             raise ValueError("invalid bracketed host")
         ipaddress.IPv6Address(host)
     else:
-        ascii_host = host.rstrip(".").encode("idna").decode("ascii")
+        ascii_host = host.removesuffix(".").encode("idna").decode("ascii")
         if len(ascii_host) > 253 or not all(DNS_LABEL.fullmatch(label)
                                             for label in ascii_host.split(".")):
             raise ValueError("invalid hostname")

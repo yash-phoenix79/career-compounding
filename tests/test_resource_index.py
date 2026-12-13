@@ -39,3 +39,11 @@ class IndexTest(unittest.TestCase):
         self.assertEqual((data["raw"], data["unique"]), (2, 1))
         self.assertEqual([r["original"] for r in data["records"]["https://example.test/p"]],
                          ["https://EXAMPLE.test/p?utm_medium=one", "https://example.test/p?UTM_source=two"])
+
+    def test_single_dns_root_dot_and_repeated_dots(self):
+        data = self.index("https://valid.test./path https://invalid.test../path "
+                          "https://neighbor.test/path")
+        self.assertEqual(set(data["records"]),
+                         {"https://valid.test./path", "https://neighbor.test/path"})
+        rejected, = data["unresolved"]
+        self.assertEqual(rejected["original"], "https://invalid.test../path")
