@@ -328,3 +328,7 @@ At close: **evidence of progress | next action | risk and follow-up | one lesson
 It is working when you can state the top commitment and next action quickly; stakeholders hear about risk early; blockers have owners and follow-ups; technical conclusions have evidence; notes stay brief; and a missed commitment leads to a factual recovery plan rather than avoidance.
 
 **Operating standard:** face reality, make the next responsible move, communicate early, and leave evidence.
+
+## Professional judgment reference
+
+See [Professional Judgment & Ownership Playbook](PROFESSIONAL_JUDGMENT_PLAYBOOK.md) for situation-based recall of mature ownership, delegation, execution, engineering judgment and emotional regulation.
