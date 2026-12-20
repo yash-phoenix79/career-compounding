@@ -331,42 +331,50 @@ It is working when you can state the top commitment and next action quickly; sta
 
 ## 12. Professional judgment & mature ownership
 
+Use these principles for sprint planning, task execution, collaboration and feedback. Each names its foundational root rather than reteaching the foundation.
+
 ### Ownership
 
-- Mature ownership: own outcomes within your role; coordinate dependencies without pretending to control them.
-- Responsibility without heroism: do not routinely absorb others' work or sacrifice recovery.
-- Delegation: clarify outcome, scope, authority, resources, checkpoint and acceptance evidence; retain appropriate accountability.
-- Authority-responsibility alignment: negotiate missing decision rights or resources.
-- Proactive dependencies: agree owner/date, assess alternatives, escalate early.
-- Close the loop: verify the outcome and communicate closure.
+- **Mature ownership** — Root: Control and accountability. Own outcomes within your role; coordinate dependencies without pretending to control them. Practice: Ask who owns each dependency and what you will personally verify.
+- **Responsibility without heroism** — Root: Finite capacity. Do not routinely absorb others’ work or sacrifice recovery. Practice: Negotiate scope instead of rescuing every task.
+- **Delegation** — Root: Aligned accountability and authority. Clarify outcome, scope, authority, resources, checkpoint and acceptance evidence; retain appropriate accountability. Practice: Agree the outcome, owner, checkpoint and acceptance test.
+- **Authority-responsibility alignment** — Root: Control and accountability. Negotiate missing decision rights or resources. Practice: Ask for a named decision maker before accepting a deadline.
+- **Proactive dependencies** — Root: Interdependence. Agree owner/date, assess alternatives, escalate early. Practice: Start external dependencies first; confirm the next checkpoint.
+- **Close the loop** — Root: Feedback and verification. Verify the outcome and communicate closure. Practice: Confirm the test, handoff and stakeholder acknowledgment.
 
 ### Execution
-- Capacity before commitment; ambitious outcomes, conservative commitments.
-- Limit WIP; finish before expanding.
-- Evidence over activity; distinguish attempted, completed and verified.
-- Early escalation and no surprises; communicate risk while options remain.
-- Reduce uncertainty first; establish definition of done.
-- End-to-end thinking: validation, rollout, monitoring, failure handling and customer impact.
+
+- **Capacity before commitment** — Root: Finite capacity. Ambitious outcomes, conservative commitments. Practice: Show commitments and available capacity; negotiate a trade-off.
+- **Limit work in progress** — Root: Finite attention. Finish before expanding. Practice: Keep at most two active work items; finish or explicitly park before taking more.
+- **Evidence over activity** — Root: Reality and feedback. Distinguish attempted, completed and verified. Practice: Show a test result or a reviewed deliverable, not hours spent.
+- **Early escalation and no surprises** — Root: Information reduces risk. Communicate risk while options remain. Practice: Share evidence, impact, forecast, mitigation and decision needed.
+- **Reduce uncertainty first** — Root: Reality and feedback. Establish definition of done and test the riskiest assumption. Practice: Run one experiment or ask one precise question.
+- **End-to-end thinking** — Root: Systems and consequences. Consider validation, rollout, monitoring, failure handling and customer impact. Practice: Check the unhappy path and verify operational handoff.
 
 ### Engineering judgment
-- First principles; validate assumptions using evidence.
-- Prefer reversible decisions under uncertainty; consider second-order effects.
-- Choose simplest sufficient solution; independently verify AI output.
-- Intellectual humility: update beliefs when evidence changes.
+
+- **First principles** — Root: Reality and causality. Validate assumptions using evidence. Practice: Trace the mechanism; test the hypothesis.
+- **Reversible decisions** — Root: Uncertainty and optionality. Prefer reversible decisions under uncertainty; consider second-order effects. Practice: Use a small reversible experiment before a costly commitment.
+- **Simplest sufficient solution** — Root: Constraints and trade-offs. Choose the simplest sufficient solution; independently verify AI output. Practice: Compare alternatives and run an independent acceptance test.
+- **Intellectual humility** — Root: Fallibility and feedback. Update beliefs when evidence changes. Practice: State what changed your mind and revise the forecast.
 
 ### Emotional mastery
-- Separate emotion from responsibility; act despite discomfort.
-- Separation of tasks: own conduct, not others' opinions.
-- Feedback is information, not identity.
-- Courage under uncertainty; recovery over self-punishment.
+
+- **Separate emotion from responsibility** — Root: Control and accountability. Act despite discomfort. Practice: Name the fear, then send the necessary factual update.
+- **Separation of tasks** — Root: Control and accountability. Own your conduct, not others’ opinions. Practice: Ask a precise question even if you fear judgment.
+- **Feedback is information, not identity** — Root: Fallibility and feedback. Turn criticism into a concrete change. Practice: Clarify the observable behavior and practice the replacement.
+- **Courage under uncertainty** — Root: Finite knowledge. Take the next responsible action without waiting for confidence. Practice: Start a ten-minute investigation.
+- **Recovery over self-punishment** — Root: Finite capacity. Protect sustainable performance. Practice: Use recovery mode when depleted, then explicitly resume.
 
 ### People and organizational intelligence
-- Principal-agent awareness: examine incentives without assuming bad faith.
-- Manage expectations; communicate changes early.
-- Trust through predictability; clarify rather than mind-read.
-- Respectful assertiveness; optimize collective and customer outcomes.
+
+- **Principal-agent awareness** — Root: Incentives and interdependence. Examine incentives without assuming bad faith. Practice: Ask what constraints or outcomes another team is optimizing.
+- **Manage expectations** — Root: Information reduces risk. Communicate changes early. Practice: Align scope, date and decision rights before surprises occur.
+- **Trust through predictability** — Root: Feedback and consistency. Clarify rather than mind-read. Practice: Keep commitments or proactively update the forecast.
+- **Respectful assertiveness** — Root: Aligned accountability and authority. Optimize collective and customer outcomes while making boundaries explicit. Practice: State the trade-off respectfully and ask for a decision.
 
 ### Situation-based recall
+
 - Blocked: evidence, precise question, owner, next checkpoint, escalation if needed.
 - Overloaded: expose capacity and ask which commitment to move.
 - Delegating: outcome, authority, resources, checkpoint, acceptance.
