@@ -199,3 +199,24 @@ For every entry, record:
 - Outcome: keep, adapt, or discard, with a reason.
 
 The goal is to turn a few discoveries into shipped work, not to grow an endless bookmark list.
+
+## Pstack / Lauren Tan — evidence-first adoption (2026-12-31)
+
+Founder requests active application to independent engineering practice and work, not passive bookmarking. All seven supplied upstream repositories resolved and their READMEs were inspected (the pstack README is a subdirectory). These are research candidates, not a dependency manifest. The author's quality-first doctrine is useful; viral claims of PR volume, rollback rates and unattended success are not independently verified. No code executed, license audit completed, or installation performed.
+
+| Upstream | Useful specific mechanism | Disposition and bounded exercise |
+|---|---|---|
+| [poteto/how](https://github.com/poteto/how) | Investigate before changing; explain overview, concepts, runtime flow, source locations and gotchas; distinguish explanation from critique. | **Adopt method now.** Independently trace a small Java service or unfamiliar module; compare predictions against tests and source references, then explain it without AI. |
+| [cursor/plugins — pstack](https://github.com/cursor/plugins/tree/main/pstack) | Route by task type; investigation, reproduction/root-cause evidence, feature/refactor playbooks, runtime forensics, verification and shipping. | **Adapt selectively now.** Use original, tool-agnostic playbooks from Work OS. Review one skill at a time in a personal sandbox; no bulk install or unattended merge. |
+| [poteto/verification-skill-example](https://github.com/poteto/verification-skill-example) | Feature map, exercise instructions, environment checks, evidence and cleanup. Fictional example omits the actual driver. | **Adopt evidence pattern now.** For a toy service map endpoint, success/failure cases, exact commands and observed results; for UI add a recording only when useful. |
+| [microsoft/playwright](https://github.com/microsoft/playwright) | Browser automation, isolated contexts, screenshots/traces/video and end-to-end checks. | **Trial for personal UI.** Run one synthetic user journey and one failure case; retain safe evidence. Backend uses appropriate unit/integration/contract tests rather than mandatory video. |
+| [antithesishq/bombadil](https://github.com/antithesishq/bombadil) | Property-based testing of browser/terminal interactions. | **Trial on disposable local app.** Define an invariant and find/reproduce one violation; backend equivalent is property-based testing and bounded fault injection. Never target real systems/accounts without authorization. |
+| [poteto/noodle](https://github.com/poteto/noodle) | Skill-oriented orchestration and task coordination. | **Evaluate only.** Compare a small synthetic builder/reviewer task with a direct baseline and the existing Neural Swarms candidate; isolated scope, cost/stop gates, no new YARA runtime. |
+| [poteto/brainmaxxing](https://github.com/poteto/brainmaxxing) | Markdown knowledge vault, reflection/review, memory retrieval and hooks. | **Borrow reflection now.** Use existing Work OS/SOPHIA, convert one repeated failure into a validated check; no duplicate memory system, unreviewed hooks or confidential logs. |
+
+### How this enters existing practice
+
+- **Work:** See [Work OS evidence-first workflow](WORK_OS.md#13-evidence-first-engineering-pstack-inspired). Start with the next actual eligible task, using only employer-authorized tools and systems. Do not transfer internal code, logs, diagrams, customer/payment data, or credentials to personal AI, GitHub, or memory. No installation on work equipment or changes to production/approval policies are authorized by this note.
+- **FORGE:** Existing Sunday discretionary software-factory lab, one candidate at a time; first prioritize how + verification pattern on a synthetic Java bug. Reuse the current 5/20/5-minute allocation; combine compatible candidates instead of adding a new curriculum. Then try UI Playwright/Bombadil, and only if justified compare Noodle. Pstack and brainmaxxing practices may be assessed in the same trials. No catch-up debt.
+- **YARA:** Apply the design principles within approved learning/operation. Existing development hold remains; no production integration or deployment until specific bounded approval.
+- **Acceptance:** A reproducible result with passing required checks (or explicitly failed/not verified), minimal diff, evidence, next lesson and adoption/skip decision. Human review/permission gates remain; never bypass failing CI, security checks, or merge controls. Test within an authorized scope. Prioritize correctness, customer outcomes and independently retained understanding, not PR count.
