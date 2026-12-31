@@ -384,3 +384,29 @@ Use these principles for sprint planning, task execution, collaboration and feed
 
 ### REWIRE
 Rotate one relevant principle in existing routine: foundational root → situation → deliberate response → observable evidence. Do not repeat entire playbook daily or add homework. Saturday review one actual professional outcome and one behavior to improve. Extend only with distinct reusable principles, not duplicate slogans. No confidential employer details. Discussed is not mastery.
+
+## 13. Evidence-first engineering (pstack-inspired)
+
+Owner direction 2026-12-31: adopt selected Lauren Tan / pstack practices in actual engineering work and independent practice, not a new curriculum. Start with the next normal eligible task. See [seven upstream references and evaluation dispositions](SOFTWARE_FACTORY_AND_TOOLS.md#pstack--lauren-tan--evidence-first-adoption-2026-12-31). The following is an original lightweight workflow, not an installation of upstream skills.
+
+### Six steps for a real work item
+
+1. **Map before modifying (HOW).** First make an independent attempt: expected behavior, entry point, call/data flow, important state/invariants, dependencies, failure modes, and questions. Use code navigation, tests and authorized documentation; an approved internal assistant can challenge the map and point to source. Label unverified assumptions. Deep-dive with one or two concrete hypotheses; timebox and ask the SME a precise question early if blocked.
+2. **Specify the outcome (AIM).** Write the smallest customer-facing or engineering outcome, scope/non-goals, acceptance cases and verification command. Confirm ambiguous requirements with the owner. Do not confuse a plausible implementation with the expected behavior.
+3. **Reproduce and implement (BUILD).** For bugs, obtain a safe failing regression case before the fix where feasible; explain the root cause and change the smallest necessary surface. For new features, test normal, boundary and failure cases. Personally understand and defend the diff. If blocked, report evidence, attempted approaches, next owner and next checkpoint rather than silently continuing.
+4. **Prove behavior (VERIFY).** Run approved unit/integration/contract and relevant reliability checks; for a UI, a safe recording or trace may help. Backend evidence is usually assertions, service behavior and sanitized traces plus invariant/failure-case checks. Use an independent review pass where authorized; never claim passing tests that did not run.
+5. **Land responsibly (REVIEW).** Review diff, data security, edge cases, failure/rollback and operational consequences. Report exact commands/results and remaining risks in the normal approved review workflow. Required approvals and CI must pass; escalate flakes, do not bypass them. Human owns the merge and any consequential actions.
+6. **Compound (REFLECT).** At existing work close/weekly review, identify one useful or recurring failure. Decide whether a better regression test, lint rule, checklist or reusable insight would prevent it. Get normal team agreement before changing shared rules. Keep private internal observations in authorized work systems only, and only generalized non-confidential lessons in this personal repo/SOPHIA.
+
+### Copy-ready prompts for an authorized internal assistant
+
+- HOW: "Read-only investigation. Explain the relevant request/data flow, source locations, invariants and likely failure modes. Distinguish observed facts from hypotheses. Give me the smallest way to verify each; do not edit anything."
+- BUG: "Challenge my root-cause hypothesis using the available code/tests. Propose a minimal reproducible failing case, the smallest fix and regression checks. Do not edit until I have reviewed the plan."
+- VERIFY: "Review this change against the agreed acceptance criteria. Identify missing edge cases, data/security concerns, failure and rollback behavior. Specify reproducible checks and clearly distinguish executed evidence from suggestions."
+- REFLECT: "From my verified, non-sensitive lesson, suggest one concrete prevention mechanism. Prefer a regression test or enforceable check to a long instruction. Do not modify rules or memory automatically."
+
+### First application and completion evidence
+
+On the next ordinary work item, allocate 10–15 minutes inside the task's existing investigation/verification time (not additional homework): map one unfamiliar flow by hand, validate the map, identify one acceptance/failure case. If it is an implementation task, continue the six-step loop as part of normal delivery. In existing FIELD OPS, ask whether the map is verified, the next action is clear and an unblock/communication is needed. At weekly review use one actual outcome: source-backed understanding, timely escalation, regression check, approved review or defect prevented. Do not report employer details here. Preserve on-call/recovery overrides and current sprint commitments.
+
+No use of personal agents, external AI, personal GitHub, third-party skill installation, arbitrary tool execution, or data exports with employer material unless expressly authorized by employer policy. Do not automate access to login/payments, production changes, credentials, destructive tests, or unattended merging. Independent competence and reliable customer outcomes remain the goals, not number of PRs. Personal playgrounds must use synthetic data and isolated resources. No additional tracker, schedule, spend or YARA deployment.
