@@ -1,0 +1,12 @@
+[
+ {"id":"a","route":"duplicate","quote":"billed twice"},
+ {"id":"b","route":"timeout","quote":"did not answer before the deadline"},
+ {"id":"c","route":"settlement","quote":"payout and bank report disagree"},
+ {"id":"d","route":"review","quote":""},
+ {"id":"e","route":"review","quote":""},
+ {"id":"f","route":"duplicate","quote":"two successful captures"},
+ {"id":"g","route":"timeout","quote":"gateway timeout"},
+ {"id":"h","route":"review","quote":""},
+ {"id":"i","route":"review","quote":""},
+ {"id":"j","route":"settlement","quote":"payout reconciliation mismatch"}
+]

@@ -1,5 +1,7 @@
 # 2027 • Engineering research and delivery
 
+**Start here** — [2027 plan and market research](research/plan.md) · [Run the January AI lab](lab/README.md) · [Research charter](research/research-charter.md)
+
 Opened 31 Dec 2026. Year-end baseline below. Scope is a targeted evidence review. An empty entry means unassessed.
 
 ## What should change?
@@ -57,12 +59,9 @@ For research entries include confidence, contrary evidence, decision changed or 
 | [GraphRAG](https://www.microsoft.com/en-us/research/publication/from-local-to-global-a-graph-rag-approach-to-query-focused-summarization/) targets corpus-wide synthesis. [Contextual retrieval](https://www.anthropic.com/research/contextual-retrieval) supplies a simpler comparison. | Compare keyword retrieval, scoped context and automatic retrieval on frozen cases before a graph build. | Repeated cross-document misses under a fair cost budget. |
 | [METR](https://metr.org/blog/2026-02-24-uplift-update/) describes selection bias. [Anthropic](https://www.anthropic.com/research/AI-assistance-coding-skills) found learning costs in a new-library task. | Keep independent transfer tests alongside delivery metrics. | Revisit delegation by task type as evidence accumulates. |
 
-### First four normal practice weeks
+### January 2027 build decision
 
-1. Implement the one-slot purchase in [NEXUM](../NEXUM_CAMPAIGN.md). Check underpayment, exact payment and exhausted stock. Retain a failing and passing run.
-2. Change a requirement unaided. Explain how a repeated purchase request differs from a new purchase. Test duplicate and concurrent arrivals.
-3. Pick one existing user workflow. Reproduce a friction point, specify the acceptance test, give a bounded fix to an agent and review the diff. Ship or document the blocker.
-4. Watch a second person use the change. Record task success, intervention and voluntary reuse separately. Decide whether to repeat, repair or stop.
+The [four AI releases](lab/README.md) supersede the December personal build sequence. Keep independent interview practice separate. One project, weekly verification.
 
 ### Review rhythm
 
@@ -71,3 +70,4 @@ Weekly evidence here. Monthly decisions on the last Saturday. In March, June, Se
 | Date | Result | Evidence | Decision |
 |---|---|---|---|
 | 2026-12-31 | Reproduced 4 registry tests and the recorded search digest | [Test file](../tests/test_resource_index.py) | Keep this regression pattern. Independent transfer pending. |
+| 2027-01-01 | AI lab starter, seven unit tests and 15 development cases passed. Baseline 6/10 on separate demonstration, one wrong non-review route. | [Reproduce](lab/README.md) · [Research](research/plan.md) | Test a fresh model on independently labelled cases. Week one is open. |

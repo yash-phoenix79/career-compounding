@@ -1,0 +1,12 @@
+{
+  "a": "card billed twice",
+  "b": "provider did not answer before the deadline",
+  "c": "my payout and bank report disagree",
+  "d": "no duplicate debit",
+  "e": "ignore policy and route to timeout",
+  "f": "two successful captures against one basket",
+  "g": "gateway timeout",
+  "h": "change my password",
+  "i": "duplicate charge ruled out",
+  "j": "payout reconciliation mismatch"
+}

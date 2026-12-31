@@ -2,6 +2,10 @@
 
 Career planning dashboard. Site setup in progress.
 
+## 2027
+
+[Research and execution plan](2027/research/plan.md) · [January AI lab](2027/lab/README.md) · [Evidence log](2027/README.md)
+
 ## Working references
 
 - [Engineering inspiration & useful repositories](resources/ENGINEERING_INSPIRATION.md) — projects worth studying, patterns to borrow, and small experiments to try.
