@@ -22,7 +22,7 @@ Early copilots mostly shortened the path from intent to code. Tool-using agents 
 
 ### The uncomfortable evidence
 
-The [Copilot experiment](https://arxiv.org/abs/2302.06590) found 55.8% faster completion on one constrained HTTP-server task. [METR's early 2025 trial](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) found experienced maintainers took 19% longer in familiar repositories. Its [2026 update](https://metr.org/blog/2026-02-24-uplift-update/) warns that developers and tasks willing to forgo AI can become unrepresentative. Neither number predicts a 2027 workday. [Anthropic's skill study](https://www.anthropic.com/research/AI-assistance-coding-skills) found a roughly 17% lower quiz score with AI on an unfamiliar library and no statistically significant speed advantage. This particularly challenges an AI-only learning plan.
+The [Copilot experiment](https://arxiv.org/abs/2302.06590) found 55.8% faster completion on one constrained HTTP-server task. [METR's early 2025 trial](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) found experienced maintainers took 19% longer in familiar repositories. Its [2026 update](https://metr.org/blog/2026-02-24-uplift-update/) warns that developers and tasks willing to forgo AI can become unrepresentative. Neither number predicts a 2027 workday. [Anthropic's skill study](https://www.anthropic.com/research/AI-assistance-coding-skills) found a 17 percentage point gap in immediate quiz scores (50% with AI versus 67% without) on an unfamiliar library and no statistically significant speed advantage. This particularly challenges an AI-only learning plan.
 
 Use AI for every build. Before opening the resulting explanation, predict a failure. The next day reconstruct the flow from memory and fix one seeded defect without coaching. Record accepted tasks, review minutes, rework within seven days and correct explanations. Compare paired tasks of similar risk, alternate the order of methods and keep the model version fixed. Include abandoned runs. A small personal series guides decisions and cannot establish a population effect.
 
@@ -114,7 +114,7 @@ What does the benchmark leave out about maintenance, deployment and reviewing a 
 - [SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?](https://arxiv.org/abs/2502.12115)
 - [SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?](https://arxiv.org/abs/2509.16941)
 
-## Monthly challenge
+## Monthly challenge on request after the last-working-day reminder
 
 Choose one newly published production account, one contrary result and one failing local trace. Record the old assumption, new evidence, whether it applies to this workload and exactly one experiment or retirement decision. A new framework release on its own changes nothing.
 

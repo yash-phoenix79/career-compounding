@@ -118,7 +118,9 @@ Practice implications: solve an unseen problem out loud with complexity, clarify
 | [VISA Senior Software Engineer (Sr. SW Engineer) Bangalore Jan 2025 Reject](https://leetcode.com/discuss/post/6303697/) | Algorithms, Coding, LLD, HLD |
 | [SAP Labs (T2) interview experience](https://leetcode.com/discuss/post/8102817/sap-labs-t2-interview-experience-by-anon-dpqm/) | Algorithms, HLD, Behavior |
 
-## Compensation index • 100 posts
+## Compensation index • 100 text matches
+
+Audit found 71 base, 6 fixed and 23 ambiguous salary matches. Some are older than the search window, including 2024 entries. Post 6688053 is a promotion question. Do not count this table as verified offers or infer a compensation distribution.
 
 First matched base, fixed or salary statement expressed in lakh rupees. Removed obvious prior-pay, advice and comparison matches. The salary column may include PF, variable components, current pay or a different offer. No estimate of medians or employer pay bands. Check the underlying post, year, level and fixed cash definition before relying on a figure. Only compare a written offer to equivalent annual components. No personal handles or contact details collected.
 

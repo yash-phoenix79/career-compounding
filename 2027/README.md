@@ -1,6 +1,6 @@
 # 2027 • Engineering research and delivery
 
-**Start here** — [2027 plan and market research](research/plan.md) · [Run the January AI lab](lab/README.md) · [Research charter](research/research-charter.md)
+**Start here** — [Weekly design and shipping](weekly.md) · [Research conclusions](research/closeout.md) · [2027 plan and market research](research/plan.md) · [Run the January AI lab](lab/README.md) · [Research charter](research/research-charter.md)
 
 Opened 31 Dec 2026. Year-end baseline below. Scope is a targeted evidence review. An empty entry means unassessed.
 
@@ -24,11 +24,9 @@ Use primary artifacts and employer sources first. Include counterexamples and fa
 
 ## Delivery and review
 
-Monday choose one user, one behavior and one acceptance test. Saturday ask for the runnable change and a result. Cut scope or carry the same item forward when unfinished. Distinguish proposed, attempted, shipped, verified and reused. Reuse needs a second real use.
+Every week pair one personally authored system design with one working end-to-end product. [Weekly acceptance criteria and four design prompts](weekly.md). The January lab is the only personal project. Interview drills stay separate.
 
-First candidate if still open — [vending machine](../exercises/vending-machine/README.md). Demonstrate that an out-of-stock selection preserves credit and inventory. Run a test and explain the state transition. If already verified, take the next unfinished requirement.
-
-Last Saturday review only material changes. Outside the review, investigate a specific blocker, live opportunity or decision with a deadline. Default to continuing the current work.
+Last working day at 06:00 IST, prompt once for a joint [research refresh](research/closeout.md). Review material changes on request. Otherwise investigate only a specific blocker, live opportunity or decision with a deadline.
 
 ## Evidence log
 
@@ -65,9 +63,10 @@ The [four AI releases](lab/README.md) supersede the December personal build sequ
 
 ### Review rhythm
 
-Weekly evidence here. Monthly decisions on the last Saturday. In March, June, September and December compare the quarter with baseline and choose one investment to keep and one to stop. In December review the whole year, check subsequent changes on December 31 and carry forward one verified constraint. Label estimates, untested claims and gaps. Keep personal records elsewhere.
+Weekly design and product evidence here. Engineering research reminder on the last working day. In March, June, September and December compare the quarter with baseline and choose one investment to keep and one to stop. In December review the whole year, check subsequent changes on December 31 and carry forward one verified constraint. Label estimates, untested claims and gaps. Keep personal records elsewhere.
 
 | Date | Result | Evidence | Decision |
 |---|---|---|---|
 | 2026-12-31 | Reproduced 4 registry tests and the recorded search digest | [Test file](../tests/test_resource_index.py) | Keep this regression pattern. Independent transfer pending. |
 | 2027-01-01 | AI lab starter, seven unit tests and 15 development cases passed. Baseline 6/10 on separate demonstration, one wrong non-review route. | [Reproduce](lab/README.md) · [Research](research/plan.md) | Test a fresh model on independently labelled cases. Week one is open. |
+| 2027-01-01 | Research audit and two synthetic design experiments | [Findings and limitations](research/closeout.md) · [Reproduce](research/probe.py) | Require the engineer’s design and usable release together. January 9 remains open. |

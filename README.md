@@ -4,6 +4,8 @@ Career planning dashboard. Site setup in progress.
 
 ## 2027
 
+[Weekly design and shipping](2027/weekly.md) · [Research conclusions](2027/research/closeout.md)
+
 [Research and execution plan](2027/research/plan.md) · [January AI lab](2027/lab/README.md) · [Evidence log](2027/README.md)
 
 ## Working references

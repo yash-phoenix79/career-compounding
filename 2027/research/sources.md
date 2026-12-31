@@ -1,6 +1,6 @@
 # Practitioner and engineering source map
 
-January 2027 • 31 distinct named speakers from presentation summaries, 34 talks and 79 engineering article links. Discovery index from InfoQ and engineering domains via targeted search. Mixed vintages, title or summary screening only. This is not a claim to have watched every talk or replicated every system. Company accounts favor successful teams. Cross-check against failures. Only open a reference if it changes a pending test.
+January 2027 • 31 distinct named speakers from presentation summaries, 33 distinct talk titles and 75 engineering article leads. Removed four archive pages and a second listing for the same talk title. Discovery index from InfoQ and engineering domains via targeted search. Mixed vintages, title or summary screening only. This is not a claim to have watched every talk or replicated every system. Company accounts favor successful teams. Cross-check against failures. Only open a reference if it changes a pending test.
 
 ## Four questions to take into a design review
 
@@ -15,7 +15,6 @@ January 2027 • 31 distinct named speakers from presentation summaries, 34 talk
 - Maria Ntalla, Zoe Vance — [Decoding Distributed Systems](https://www.infoq.com/presentations/distributed-systems-components-designs)
 - Aysylu Greenberg — [Distributed Systems in Practice, in Theory](https://www.infoq.com/presentations/patterns-distributed-systems)
 - Teena Idnani — [Building Distributed Event-Driven Architectures across Multi-Cloud Boundaries](https://www.infoq.com/presentations/presentations/event-driven-multi-cloud)
-- Aysylu Greenberg — [Distributed Systems in Practice, in Theory](https://www.infoq.com/presentations/distributed-systems-patterns)
 - Anahit Pogosova — [The Art of Embracing Failures with Serverless Architectures](https://www.infoq.com/presentations/serverless-failure-aws)
 - [From AI Agent Demo to Production: Automated Testing and Evaluation](https://www.infoq.com/presentations/ai-agent-testing-evaluation)
 - Susan Chang — [Building Reusable Evaluation Frameworks for Agentic AI Products](https://www.infoq.com/presentations/elastic-ai-agent-evaluations)
@@ -114,10 +113,6 @@ January 2027 • 31 distinct named speakers from presentation summaries, 34 talk
 - [How we prepare Shopify for BFCM (2025) - Shopify](https://shopify.engineering/bfcm-readiness-2025)
 - [Scaling Shopify's BFCM Live Map: An Apache Flink Redesign - Shopify](https://shopify.engineering/bfcm-live-map-2021-apache-flink-redesign)
 - [7 Ways to Make Your SQL Workshop Beginner-friendly - Shopify](https://shopify.engineering/7-ways-make-sql-workshop-beginner-friendly)
-- [Production Engineering Archives - Engineering at Meta](https://engineering.fb.com/2025/01/21/production-engineering/)
-- [Production Engineering Archives - Engineering at Meta](https://engineering.fb.com/2024/06/12/production-engineering/)
-- [Production Engineering Archives - Engineering at Meta](https://engineering.fb.com/2022/06/14/production-engineering/)
-- [Production Engineering Archives - Engineering at Meta](https://engineering.fb.com/2014/11/14/production-engineering/)
 - [SLICK: Adopting SLOs for improved reliability - Engineering at Meta](https://engineering.fb.com/2021/12/13/production-engineering/slick/)
 - [Scaling services with Shard Manager - Engineering at Meta](https://engineering.fb.com/2020/08/24/production-engineering/scaling-services-with-shard-manager/)
 - [FOQS: Scaling a distributed priority queue - Engineering at Meta](https://engineering.fb.com/2021/02/22/production-engineering/foqs-scaling-a-distributed-priority-queue/)

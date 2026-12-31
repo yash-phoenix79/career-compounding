@@ -1,6 +1,6 @@
 # 2027 decision • build reliable AI products
 
-**First action** — Run [the payment incident lab](../lab/README.md). Explain why the classifier misses “card billed twice”. Then compare a real model on fresh cases. The four January releases replace earlier personal project suggestions. Keep interview drills inside their existing time.
+**Start with [the weekly design brief](../weekly.md) and [the evidence audit](closeout.md).** Draft your own design first. Then run [the payment incident lab](../lab/README.md). Explain why the classifier misses “card billed twice”. Then compare a real model on fresh cases. The four January releases replace earlier personal project suggestions. Keep interview drills inside their existing time.
 
 ## What the research changes
 
@@ -49,7 +49,7 @@ Keep the existing 90-minute weekday block. Use 30 minutes for unaided coding, 20
 | Nov | Teach a peer to operate the system and run an incident exercise without the author. |
 | Dec | Re-run January cases, compare independent skill, external usage, responsibility and actual liquid savings privately. Close December 31 with one bet to continue and one to retire. |
 
-From February onward each week ships one usable increment of the current problem. New feature, reproducible failure test, measured optimization or recovery demo all qualify when runnable. A plan, course, or generated change without verification does not. One active build. Keep wider knowledge systems, custom frameworks and autonomous merging parked until repeated evidence demands them.
+Every week requires one personal system design paired with one usable end-to-end product. In February, expose each service change through a working user task. A contract, test, optimization or recovery demo alone is insufficient. A plan, course, or generated change without verification does not. One active build. Keep wider knowledge systems, custom frameworks and autonomous merging parked until repeated evidence demands them.
 
 ### Product and distribution test
 
@@ -57,6 +57,6 @@ Use [Paul Graham's manual approach](https://paulgraham.com/ds.html) and [Linear'
 
 ### Review and coverage
 
-Friday review actual closure. Saturday retain command, observed result, failure and next decision in the [existing log](../README.md). On the last Saturday sample five eligible roles, one pay signal, one new engineering report and one counterexample. Compare with the previous month, change at most one priority and keep a dated source. Quarter ends review interviewing, ownership, repeat use, money and sustainable capacity. Keep personal evidence private.
+Friday review actual closure. Saturday retain command, observed result, failure and next decision in the [existing log](../README.md). On the last working day, send only a reminder. When a joint refresh is requested, sample five eligible roles, one pay signal, one new engineering report and one counterexample. Compare with the previous month, change at most one priority and keep a dated source. Quarter ends review interviewing, ownership, repeat use, money and sustainable capacity. Keep personal evidence private.
 
 Three parallel investigations covered hiring, engineering and economics. The [practitioner index](sources.md) maps speakers and engineering accounts. The [AI report](ai.md) distinguishes selected evidence from its implementation and paper catalogs. [Nine markets](economics.md) are screens, not net-pay forecasts. These registers are discovery samples, with partial reading, mutable listings, overlapping sources and no verified census of open roles, authentic offers or talent density. No causal 2027 forecast. A real interview, written offer, blinded evaluation or paying customer outranks this analysis.

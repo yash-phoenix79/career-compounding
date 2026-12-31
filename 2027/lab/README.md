@@ -1,5 +1,7 @@
 # Payment incident assistant • four January releases
 
+**Every week requires [your own system design and a finished product](../weekly.md).** Draft the design before asking AI for a solution. A test alone cannot close a week.
+
 A support engineer has one decision. Which check is safe to do next, and when should a human take over? Work only with fictional tickets, transactions and runbooks. Never move money, retry payments or ingest real incidents. A label is a hypothesis. No accounts, hosted inference, GPU or packages required.
 
 ## Run the first slice
@@ -23,7 +25,7 @@ The first command recommends checking provider status. The second asks for revie
 
 ## Four releases locked for January 2027
 
-Each release must run end to end by itself from a clean checkout. Keep the prior command working. Monday freeze the example and acceptance test. Tuesday implement the smallest path. Wednesday break it. Thursday compare with the last version. Friday cut scope and document the command. Saturday verify within the existing review. January 1–3 is setup and recovery. No extra weekend debt.
+Each release must run end to end by itself from a clean checkout. Keep the prior command working. Monday draft the design and freeze the example and acceptance test. Tuesday implement the smallest path. Wednesday break it. Thursday compare with the last version. Friday cut scope and document the command. Saturday verify within the existing review. January 1–3 is setup and recovery. No extra weekend debt.
 
 ### January 4–9 · Ticket router
 
@@ -43,6 +45,6 @@ Run the same command on two prompt versions. Freeze 20 scenarios, reserve five u
 
 ## How to use AI while keeping the skill
 
-Write the acceptance example first. Ask one coding agent to implement a bounded diff. Give a fresh reviewer the requirement and a deliberately failing scenario. Run the checks yourself. Explain one trace and change one rule without help. On a recovery week cut to one input, one tested behavior and one command. Log a missed release honestly. Never equate an agent's output with an independent skill.
+Write the acceptance example first. Ask one coding agent to implement a bounded diff. Give a fresh reviewer the requirement and a deliberately failing scenario. Run the checks yourself. Explain one trace and change one rule without help. On a recovery week cut to one small design, one useful path, one failure and one command. Log a missed release honestly. Never equate an agent's output with an independent skill.
 
 Use the existing [evidence table](../README.md) for date, release, exact proof and decision. No other tracker. On January 31 keep the smallest version that improved a real task. If there is no user problem, reuse the evaluation code elsewhere and retire the assistant.
