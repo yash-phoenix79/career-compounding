@@ -17,6 +17,15 @@ A curated collection of projects, tools, patterns, and builders worth studying o
 - **How to evaluate it:** Read the specification and examples, build one small utility, then assess portability, maintainability, accessibility, and whether its constraints fit the use case.
 - **Status:** Worth exploring; not yet adopted as a standard.
 
+## Supplementary learning resources
+
+### LearnDL — deep learning intuition
+- **Resource:** [Learn DL](https://www.learndl.org/learn)
+- **Decision (2026-12-31):** Keep as a P1 supplementary reference for AI engineering, not a new curriculum.
+- **Use:** Visual explanations of neural networks, backpropagation, gradient descent, attention, transformers, pretraining and retrieval/tool use. Prioritize fundamentals and NLP when relevant to the active FORGE topic.
+- **Time budget:** One optional 20-minute exploration within existing learning time; no separate assignments or requirement to complete the course. Deprioritize computer vision and audio unless a concrete need arises.
+- **Evidence:** Course index inspected on 2026-12-31; individual lessons and exercises have not been comprehensively reviewed. Keep the existing primary AI engineering resource and Mission 31 priorities unchanged.
+
 ## How to use this collection
 
 For every entry, capture:
