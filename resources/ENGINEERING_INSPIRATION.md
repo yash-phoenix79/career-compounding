@@ -26,6 +26,18 @@ A curated collection of projects, tools, patterns, and builders worth studying o
 - **Time budget:** One optional 20-minute exploration within existing learning time; no separate assignments or requirement to complete the course. Deprioritize computer vision and audio unless a concrete need arises.
 - **Evidence:** Course index inspected on 2026-12-31; individual lessons and exercises have not been comprehensively reviewed. Keep the existing primary AI engineering resource and Mission 31 priorities unchanged.
 
+### AI systems and tool discovery — approved references (2026-12-31)
+
+All three are owner-approved supplementary resources for selective reading and later inbox review; not new curriculum tracks, installation approvals, or new projects.
+
+| Resource | Use | Disposition |
+|---|---|---|
+| [Letta — Studying Swarm Architectures](https://www.letta.com/blog/studying-swarm-architectures/) | Compare peer messaging, central delegation and code-driven workflows; measure quality, coordination overhead and cost | Priority technical reading (about 20 minutes). Two reported long-horizon benchmark tasks; results are not universal or independently reproduced here. |
+| [Agently](https://agently.dev/) | Product inspiration for a decision inbox, shared knowledge, scheduled work and human approvals | Keep as a product design reference. No subscription, connection of private accounts, or verified security/runtime claim. |
+| [Periodic Table of AI 2027](https://table.astrabook.dev/) | Discovery index of 118 advertised repositories, skills and plugins; use to find relevant upstream options against real needs | Keep as a useful on-demand catalog, including for the future inbox audit. Most entries require an X follow per the site. Do not follow accounts or execute install commands automatically; verify upstream identity, license, permissions, dependencies and operating cost first. |
+
+Existing FORGE practice and primary resources remain unchanged. Source pages screened on 2026-12-31; no independent benchmark, full tool audit or implementation undertaken.
+
 ## How to use this collection
 
 For every entry, capture:
