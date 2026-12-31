@@ -10,6 +10,8 @@ People whose work I want to study as I grow into a stronger software engineer an
 - **[Harkirat Singh](https://www.google.com/search?q=Harkirat+Singh+software+engineer)** — Study his teaching, practical project-building, and ability to help developers learn by doing.
 - **[Khushi Panwar (@smilewithkhushi)](https://x.com/smilewithkhushi)** — Study her blend of developer advocacy, technical education, content creation, and community/ecosystem building across Web3, AI, and developer tools. Focus on how she makes complex technology approachable and helps developers discover and adopt products. Treat public profile claims as self-reported unless independently verified.
 
+- **[Jason Wei](https://www.jasonwei.net/)** — Owner-added reference (2026-12-31): study AI research, model capabilities, reasoning, experimental judgment and technical writing through his published work. Select specific primary articles or papers when relevant; no article-level review or endorsement yet.
+
 ## What to learn from them
 
 Focus on repeatable practices rather than status or online activity:
@@ -22,12 +24,12 @@ Focus on repeatable practices rather than status or online activity:
 - Build fundamentals alongside speed.
 - Keep a record of lessons that translate into my own work.
 
-## Monthly review
+## Weekly reading and monthly review
 
-Once a month, choose **one concrete thing** to study from one person:
-- A repository, technical talk, article, or product.
-- The specific engineering or product lesson.
-- One small experiment to apply that lesson.
-- What I learned after trying it.
+Once each week, use an existing Saturday morning FORGE reading/review window (or another available weekend window) for one article from the people listed above. Rotate authors based on relevance to the current career or engineering bottleneck; use their primary blogs, papers or technical writing. Aim for 15–20 minutes within the existing discretionary learning budget, not an additional fixed routine. On-call, recovery and unfinished priority work take precedence; no catch-up debt.
+
+Record in the existing learning log only: author, article title and URL, one useful principle, one limitation or counterpoint, and one way to apply it. Mark reading/application as complete only when confirmed. Do not require a new project or experiment each week.
+
+Once a month, select one particularly relevant artifact (repository, talk, article or product) for deeper review. If justified by a real need, apply one small experiment in existing practice and reflect on the evidence. New blogs can be added here as owner-supplied references without replacing the primary curriculum.
 
 The goal is to become a capable engineer with my own judgment, not to imitate someone else's identity.
