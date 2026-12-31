@@ -1,5 +1,7 @@
 # 2027 • Engineering research and delivery
 
+**[Read the 2027 evidence review and January build plan](research/verified-review.md)** · 1 January 2027. The new review supersedes conflicting claims below.
+
 **Start here** — [Weekly design and shipping](weekly.md) · [Research conclusions](research/closeout.md) · [2027 plan and market research](research/plan.md) · [Run the January AI lab](lab/README.md) · [Research charter](research/research-charter.md)
 
 Opened 31 Dec 2026. Year-end baseline below. Scope is a targeted evidence review. An empty entry means unassessed.

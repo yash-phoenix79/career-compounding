@@ -1,5 +1,7 @@
 # Career Compounding
 
+**[Read the 2027 evidence review and January build plan](2027/research/verified-review.md)** · 1 January 2027. The new review supersedes conflicting claims below.
+
 Career planning dashboard. Site setup in progress.
 
 ## 2027

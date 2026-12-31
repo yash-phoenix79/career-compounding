@@ -1,12 +1,14 @@
 # India engineering role discovery • 1 January 2027
 
+**[Read the 2027 evidence review and January build plan](verified-review.md)** · 1 January 2027. The new review supersedes conflicting claims below.
+
 165 distinct job links from 65 employer or hiring-board labels. Use these as leads and a baseline for future role comparisons. Some listings may have expired. Verify eligibility, office expectations, experience and current availability before applying.
 
 ## What to do with this evidence
 
 AI appears somewhere in 110 indexed results, but only 13 titles match the same AI vocabulary, including employer names. Among the 110, 56 also mention operations. A company describing its AI product or recruiting process can trigger a match. Seven of the 13 title matches include the company name Bolna AI. This gap is a reason to read the duties before prioritising a job. It cannot tell us how many jobs require building AI.
 
-Start with Sarvam model APIs, SigNoz backend and reliability, AiPrise engineering, Uber data and Coinbase platform. For each, annotate one explicit duty, a hard constraint and a project result that could prove readiness. For example, turn a model API prototype into a service where a reviewer can reproduce timeout handling, compare quality with a baseline and inspect per-success cost. Search adjacent infrastructure roles even when the title omits AI.
+Start with Sarvam model APIs, DoorDash backend, AiPrise engineering, Uber data and Coinbase platform. For each, annotate one explicit duty, a hard constraint and a project result that could prove readiness. For example, turn a model API prototype into a service where a reviewer can reproduce timeout handling, compare quality with a baseline and inspect per-success cost. Search adjacent infrastructure roles even when the title omits AI.
 
 ## How the sample was built
 

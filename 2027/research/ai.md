@@ -1,5 +1,7 @@
 # AI engineering in 2027 • where to place the next hour
 
+**[Read the 2027 evidence review and January build plan](verified-review.md)** · 1 January 2027. The new review supersedes conflicting claims below.
+
 Research baseline • 1 January 2027. Primary accounts describe what teams tried. Controlled studies address narrower causal questions. The experiments below are proposals. There is no defensible universal percentile for agentic engineering.
 
 **Bet on owning outcomes across the application and its runtime.** A powerful demonstration is one request that fails in a realistic way, a trace that explains why, a fix, and a replay proving the fix survives other cases within budget. Build one such system before building a platform for many.
@@ -12,7 +14,7 @@ Early copilots mostly shortened the path from intent to code. Tool-using agents 
 
 | Source | Mechanism worth copying | Where it breaks or costs too much |
 |---|---|---|
-| Lauren Tan, [how](https://github.com/poteto/how) and [Cursor pstack guide](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/07-overnight.md) | Explain a simple flow directly. For complex ones, split exploration across two to four readers and synthesize. For unattended work specify a checkable finish condition, isolated workspace, decision log and stopping rule. Bind approval to the reviewed patch. | A walkthrough can confidently describe a path that never runs. Require file references and one runtime example. These artifacts support a method, not an attributed xAI job title or personal throughput claim. |
+| Lauren Tan, [how](https://github.com/poteto/how) and [Cursor pstack guide](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/07-overnight.md) | Explain a simple flow directly. For complex ones, split exploration across two to four readers and synthesize. For unattended work specify a checkable finish condition, isolated workspace, decision log and stopping rule. Bind approval to the reviewed patch. | A walkthrough can confidently describe a path that never runs. Require file references and one runtime example. The [conference presentation](https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine) separately supports speaker-reported Grok Bot counts. They do not establish a causal effect. |
 | Alistair Gray, [Stripe Minions](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2) | Put deterministic setup, checks and transitions around bounded model decisions. Keep human review. | Internal developer tooling and predictable environments carry much of the value. Start with a script. |
 | [StrongDM](https://factory.strongdm.ai/) and [Attractor](https://github.com/strongdm/attractor) | Store realistic acceptance scenarios separately from the agent's working tests. Explore explicit workflow graphs. | Removing human code review is their experimental constraint. An agent can satisfy a weak scenario while corrupting data. Keep review and rollback for consequential changes. |
 | Ryan Lopopolo, [harness engineering](https://openai.com/index/harness-engineering/) and [Symphony](https://openai.com/index/open-source-codex-orchestration-symphony/) | Make conventions discoverable in the repository, enforce them mechanically, and dispatch work from issues once the manual path works. | Dispatching an ambiguous backlog multiplies review burden. Measure accepted outcomes per reviewer hour. |
@@ -22,7 +24,7 @@ Early copilots mostly shortened the path from intent to code. Tool-using agents 
 
 ### The uncomfortable evidence
 
-The [Copilot experiment](https://arxiv.org/abs/2302.06590) found 55.8% faster completion on one constrained HTTP-server task. [METR's early 2025 trial](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) found experienced maintainers took 19% longer in familiar repositories. Its [2026 update](https://metr.org/blog/2026-02-24-uplift-update/) warns that developers and tasks willing to forgo AI can become unrepresentative. Neither number predicts a 2027 workday. [Anthropic's skill study](https://www.anthropic.com/research/AI-assistance-coding-skills) found a 17 percentage point gap in immediate quiz scores (50% with AI versus 67% without) on an unfamiliar library and no statistically significant speed advantage. This particularly challenges an AI-only learning plan.
+The [Copilot experiment](https://arxiv.org/abs/2302.06590) found 55.8% faster completion on one constrained HTTP-server task. [METR's early 2025 trial](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) found experienced maintainers took 19% longer in familiar repositories. Its [2026 update](https://metr.org/blog/2026-02-24-uplift-update/) warns that developers and tasks willing to forgo AI can become unrepresentative. Neither number predicts a 2027 workday. [Anthropic's skill study](https://www.anthropic.com/research/AI-assistance-coding-skills) reports a 17-point gap using rounded scores. The [revised paper](https://arxiv.org/pdf/2601.20245v3#page=9) gives 15.4 percentage points on an unfamiliar library and no statistically significant speed advantage. This particularly challenges an AI-only learning plan.
 
 Use AI for every build. Before opening the resulting explanation, predict a failure. The next day reconstruct the flow from memory and fix one seeded defect without coaching. Record accepted tasks, review minutes, rework within seven days and correct explanations. Compare paired tasks of similar risk, alternate the order of methods and keep the model version fixed. Include abandoned runs. A small personal series guides decisions and cannot establish a population effect.
 
@@ -48,7 +50,7 @@ The [SOPHIA targeted run](https://github.com/yash-phoenix79/sophia/blob/main/eva
 
 These are suggested experiments. Five held-out cases are a smoke test. Rotate them after inspecting failures and expand the set before relying on small differences. Keep employer data, code and credentials out of personal projects.
 
-## Implementation atlas
+## Project atlas · includes specifications
 
 Use this as a lookup index, not a syllabus or popularity ranking. Links point to project sources, with no claim of independent production testing. Pick one per demonstrated need.
 

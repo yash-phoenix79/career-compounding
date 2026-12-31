@@ -1,12 +1,14 @@
 # 2027 research decision and refresh protocol
 
+**[Read the 2027 evidence review and January build plan](verified-review.md)** · 1 January 2027. The new review supersedes conflicting claims below.
+
 1 January 2027 · [Charter](research-charter.md) · [Annual plan](plan.md) · [Weekly deliverables](../weekly.md)
 
 ## Decision
 
 Invest in applied AI and production backend ownership together. Keep independent coding, design and communication in the interview loop. The most useful portfolio evidence is the chain from a personally chosen architecture through a reproducible failure to a working fix. Start with four complete products over one synthetic incident workflow. Keep one codebase unless the user problem changes.
 
-The earlier review mapped the market. A second pass checked source counts, earlier-career opportunities, design practice and technical counterexamples. The [five role checks](roles-audit.md) show why years, location and duties matter more than a role title. The [design review](design-evidence.md) translates research into a testable weekly habit.
+The earlier review mapped the market. A second pass checked source counts, earlier-career opportunities, design practice and technical counterexamples. The [updated role checks](verified-review.md) show why years, location and duties matter more than a role title. The [design review](design-evidence.md) translates research into a testable weekly habit.
 
 ## What changed and what might reverse this recommendation?
 
@@ -33,7 +35,7 @@ The lab's seven passing unit tests coexist with a classifier that incorrectly ro
 
 ## Coverage and limits
 
-- [Talent and delivery](sources.md) and [AI engineering](ai.md) cover the factory accounts, 31 named talk speakers, 33 distinct talk titles, 75 article leads, 53 implementation links and 25 papers. The index is a discovery aid. Detailed reading is selective.
+- [Talent and delivery](sources.md) and [AI engineering](ai.md) cover the factory accounts, 31 named talk speakers, 33 distinct talk titles, 75 article leads, 53 project references including specifications and 25 papers. The index is a discovery aid. Detailed reading is selective.
 - [Roles](jobs.md) has 165 unique URLs and 65 employer or board labels. This clears the charter range's lower bound but falls short of the 205 working target. No inference of 165 open or eligible jobs.
 - [Candidate material](candidate.md) has 101 interview IDs and 100 pay text matches. These are mixed-year reports, questions and possible current salaries. They cannot validate 100 offers. [Economics](economics.md) covers nine markets, with illustrative savings and equity arithmetic, not personalized tax estimates.
 - [The roadmap](plan.md) covers ownership, distribution, startup downside, stop conditions and sustainability. The annual plan is a decision under uncertainty. Private work, finances and personal reviews stay out of this repository.

@@ -1,8 +1,12 @@
 # Candidate evidence • 1 January 2027
 
+**[Read the 2027 evidence review and January build plan](verified-review.md)** · 1 January 2027. The new review supersedes conflicting claims below.
+
 Discovery sample of LeetCode Discuss posts. Searched named employers with India, Bengaluru or Hyderabad, experience, design or pay keywords and 2025–26 markers. Unique post IDs within each table. A date or location mentioned may refer to background, unrelated rounds or publication. Search excerpts, mixed levels and selective reporting prevent prevalence estimates. Rows are source leads, not individually authenticated outcomes. Columns reflect terms found anywhere in indexed text. A missing tag means unknown.
 
-## Interview index • 101 posts
+## Interview index • 101 post IDs
+
+Posts 8601845 and 8624146 have nearly identical narratives. Treat as one account. The original counts below describe post IDs only.
 
 Required a coding or design signal and an experience indicator, removed obvious advice requests. Search explicitly favored design, so do not generalize frequencies. Tags overlap. HLD includes generic system design and LLD includes machine coding.
 
