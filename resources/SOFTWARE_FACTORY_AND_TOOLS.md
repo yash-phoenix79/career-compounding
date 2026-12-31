@@ -56,6 +56,104 @@ Source screening: the page advertises a five-prompt factory; an external descrip
 
 **Decision:** Combine this verification workflow with a bounded Neural Swarms trial only if approved, safe and demonstrably better than ordinary coding and independent tests. Use existing Vector contracts; do not build a second runtime. No code integration, live experiment, new dependency, scheduler, or paid usage performed. Existing YARA development hold requires explicit approval of the concrete implementation slice.
 
+## Seven-stage software factory learning lab — 2027 (owner-approved 2026-12-31)
+
+The owner supplied a seven-group, 35-repository list attributed in a social post to Lauren Tan. All 35 repository identities were confirmed through GitHub metadata on 2026-12-31 as public and non-archived. Attribution, the post's suggested income and individual capability/quality claims are not verified. This is a learning/evaluation inventory, not a production stack, license audit, install list, or new curriculum. Preserve all candidates even if later rejected; duplicate functionality should be screened before running anything.
+
+### PLAN — Mission/spec contracts and durable context
+
+**Shared hands-on acceptance exercise:** Create a small file-backed spec, explicit non-goals and acceptance tests; resume from a fresh session without losing state.
+
+| Upstream repository | Identity status |
+|---|---|
+| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Public, non-archived; default branch master; trial pending |
+| [open-kitty/spec-kitty](https://github.com/open-kitty/spec-kitty) | Public, non-archived; default branch main; trial pending |
+| [open-gsd/gsd-pi](https://github.com/open-gsd/gsd-pi) | Public, non-archived; default branch main; trial pending |
+| [coleam00/ai-software-factory](https://github.com/coleam00/ai-software-factory) | Public, non-archived; default branch main; trial pending |
+| [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | Public, non-archived; default branch main; trial pending |
+
+### FACTORY — Workflow engine and execution lifecycle
+
+**Shared hands-on acceptance exercise:** Execute a bounded, deterministic two-stage toy workflow; inject one failure, inspect state and retry/recovery.
+
+| Upstream repository | Identity status |
+|---|---|
+| [coleam00/Archon](https://github.com/coleam00/Archon) | Public, non-archived; default branch dev; trial pending |
+| [superplanehq/superplane](https://github.com/superplanehq/superplane) | Public, non-archived; default branch main; trial pending |
+| [the-open-engine/zeroshot](https://github.com/the-open-engine/zeroshot) | Public, non-archived; default branch main; trial pending |
+| [fabro-sh/fabro](https://github.com/fabro-sh/fabro) | Public, non-archived; default branch main; trial pending |
+| [vercel-labs/eve-software-factory-template](https://github.com/vercel-labs/eve-software-factory-template) | Public, non-archived; default branch main; trial pending |
+
+### TEAM — Isolated workers and coordination
+
+**Shared hands-on acceptance exercise:** Run or simulate one scoped builder and read-only reviewer on a disposable fixture; verify denied writes and compare against one agent.
+
+| Upstream repository | Identity status |
+|---|---|
+| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | Public, non-archived; default branch main; trial pending |
+| [getpaseo/paseo](https://github.com/getpaseo/paseo) | Public, non-archived; default branch main; trial pending |
+| [mattpocock/sandcastle](https://github.com/mattpocock/sandcastle) | Public, non-archived; default branch main; trial pending |
+| [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) | Public, non-archived; default branch main; trial pending |
+| [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) | Public, non-archived; default branch main; trial pending |
+
+### SIGNALS — Events and intake
+
+**Shared hands-on acceptance exercise:** Feed a synthetic local ticket/message/event, deduplicate and queue one task; deny untrusted instructions and require approval for external actions.
+
+| Upstream repository | Identity status |
+|---|---|
+| [cyrusagents/cyrus](https://github.com/cyrusagents/cyrus) | Public, non-archived; default branch main; trial pending |
+| [sandbox-quantum/switch](https://github.com/sandbox-quantum/switch) | Public, non-archived; default branch main; trial pending |
+| [chenhg5/cc-connect](https://github.com/chenhg5/cc-connect) | Public, non-archived; default branch main; trial pending |
+| [agentrq/agentrq](https://github.com/agentrq/agentrq) | Public, non-archived; default branch main; trial pending |
+| [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) | Public, non-archived; default branch main; trial pending |
+
+### RULES — Permission, safety and deterministic constraints
+
+**Shared hands-on acceptance exercise:** Encode one testable invariant or command policy; demonstrate one allowed operation and one blocked violation without changing global settings.
+
+| Upstream repository | Identity status |
+|---|---|
+| [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) | Public, non-archived; default branch main; trial pending |
+| [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) | Public, non-archived; default branch main; trial pending |
+| [kaplanelad/shellfirm](https://github.com/kaplanelad/shellfirm) | Public, non-archived; default branch main; trial pending |
+| [chainloop-dev/chainloop](https://github.com/chainloop-dev/chainloop) | Public, non-archived; default branch main; trial pending |
+| [rohitg00/pro-workflow](https://github.com/rohitg00/pro-workflow) | Public, non-archived; default branch main; trial pending |
+
+### REVIEW — Independent verification and quality
+
+**Shared hands-on acceptance exercise:** Seed a reversible bug in a synthetic repository; compare detection accuracy and false positives against tests/manual review.
+
+| Upstream repository | Identity status |
+|---|---|
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Public, non-archived; default branch main; trial pending |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Public, non-archived; default branch main; trial pending |
+| [modem-dev/hunk](https://github.com/modem-dev/hunk) | Public, non-archived; default branch main; trial pending |
+| [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | Public, non-archived; default branch main; trial pending |
+| [xalgorix/xalgorix](https://github.com/xalgorix/xalgorix) | Public, non-archived; default branch main; trial pending |
+
+### RUN — Recovery, resource governance and memory
+
+**Shared hands-on acceptance exercise:** Stop and restart one local synthetic run with checkpoint evidence; measure context retention, budgets and cleanup. Avoid always-on services/cloud/Kubernetes unless a measured need requires them.
+
+| Upstream repository | Identity status |
+|---|---|
+| [Runfusion/Fusion](https://github.com/Runfusion/Fusion) | Public, non-archived; default branch main; trial pending |
+| [piomin/ai-software-factory](https://github.com/piomin/ai-software-factory) | Public, non-archived; default branch master; trial pending |
+| [davidondrej/cloudroom](https://github.com/davidondrej/cloudroom) | Public, non-archived; default branch main; trial pending |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | Public, non-archived; default branch main; trial pending |
+| [code-yeongyu/lazycodex](https://github.com/code-yeongyu/lazycodex) | Public, non-archived; default branch main; trial pending |
+
+### Weekly hands-on allocation and evidence
+
+Use one **30-minute Sunday FORGE discretionary engineering window** each normal week (not a separate appointment, notification, or additional weekday practice). Keep the Saturday purpose/ship review, its article/finance slot, actual career priority, health and recovery intact. Skip on-call/recovery, no catch-up debt. Finish an active trial before opening another. Prioritize PLAN → RULES → REVIEW, then TEAM (compare the already-screened Neural Swarms candidate), FACTORY → SIGNALS → RUN; choose one candidate based on an actual gap in the current project. Revisit untried alternatives as relevant, not a mandate to install all 35. Each is eligible for a bounded hands-on trial after source/safety review; if duplicate, unsupported, unsafe, costly or infeasible, record the reason instead of running it. The list is complete relative to the supplied post, not exhaustive of upstream tools.
+
+- **5 minutes**: define a real question or synthetic fixture and baseline; inspect pinned version, license/terms, install scripts, dependencies, supported sandbox/permissions, data handling and operating costs. Stop for unavailable preconditions.
+- **20 minutes**: run the smallest safe standalone trial (or one bounded documented reproduction from source if actual execution is not safe/feasible); existing authorized tooling and local/public synthetic inputs only, explicit limits, no new spend or secrets, no automatic external actions, no global install or persistent background processes. Report exact blocker rather than simulating a successful run. If necessary continue next week's same trial, never extend indefinitely.
+- **5 minutes**: retain test command/output, runtime/usage where available, comparison with simpler baseline, one independent explanation and adopt/adapt/defer/reject decision in existing daily FORGE archive or relevant existing project evidence; no new tracker. A code reading is not a live trial, and passing tests alone do not prove real-world value.
+
+Standalone upstream learning only while YARA development hold is in force. No YARA/Vector integration, production code, merges/deployments or broad permission expansion without separate specific approval. No employer materials, private account connections, paid APIs, unsafe scripts, provider-limit circumvention or unattended autonomous agents. Every material improvement should have a verified artifact from a justified actual trial, not a generated report. All 35 are pending trial, not implemented/adopted as dependencies.
+
 ## How to operate: the weekend software factory
 
 This workflow is inspired by a builder's process. Treat it as an experiment to adapt, not a law.
